@@ -1,0 +1,26 @@
+# MERN Auth Project Task List
+
+- [x] Project Setup Initialization
+  - [x] Initialize backend (Node + Express)
+  - [x] Initialize frontend (React + Vite)
+- [/] Backend Implementation
+  - [x] Database Connection (MongoDB)
+  - [x] User Model schema
+  - [/] Mail Utility for OTP and Verification
+  - [/] Auth Controller (Register with Email Verification, Login, Forgot Password, Reset Password)
+  - [ ] Auth Routes
+  - [ ] Auth Middleware (JWT Token validation)
+- [ ] Frontend Implementation
+  - [ ] Setup Axios and API Service
+  - [ ] React Router setup (Public/Private routes)
+  - [ ] Authentication Context (Global State)
+  - [ ] Login and Registration Pages
+  - [ ] Email Verification / OTP Input Page
+  - [ ] Forgot Password & Reset Password Pages
+  - [ ] Dashboard (Protected Route)
+  - [ ] Basic styling with CSS
+- [ ] Integration & Testing
+  - [ ] Verify Registration + Email OTP flow
+  - [ ] Verify Login JWT storage
+  - [ ] Verify Protected route access
+  - [ ] Verify Forgot/Reset Password flow
